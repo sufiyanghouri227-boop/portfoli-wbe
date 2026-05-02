@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Alex Mercer</title>
+<meta name="description" content="Start a conversation about your next web project. Response within 24 hours." />
+<meta name="theme-color" content="#0a0f1c" />
+<link rel="canonical" href="./contact.html" />
+<meta property="og:title" content="Contact — Alex Mercer" />
+<meta property="og:description" content="Start a conversation about your next web project. Response within 24 hours." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" />
+<link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="site-header">
+  <div class="container">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">A</span>
+        <span>MR<span style="color:var(--primary)">.</span>sufiyan</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-list">
+        <span></span>
+      </button>
+      <ul class="nav-list" id="nav-list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li><a class="nav-link" href="blog.html">Blog</a></li>
+        <li><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li><a class="nav-link" href="resume.html">Resume</a></li>
+        <li><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a class="btn btn-primary btn-sm" href="contact.html">Hire me</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-header">
+  <div class="container">
+    <h1>Let's build something good.</h1>
+    <p>Tell me about your project, your timeline, and what success looks like. I reply within 24 hours.</p>
+    <div class="breadcrumbs"><a href="index.html">Home</a> / <span>Contact</span></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <aside class="contact-info reveal">
+        <h2>Get in touch</h2>
+        <p>Prefer email or a call? Whatever works for you. For NDAs and longer briefs, attach a doc when you write.</p>
+        <ul>
+          <li>
+            <div class="ico" aria-hidden="true">@</div>
+            <div><div class="lbl">Email</div><a class="val" href="mailto:hello@alex.dev">hello@alex.dev</a></div>
+          </li>
+          <li>
+            <div class="ico" aria-hidden="true">☏</div>
+            <div><div class="lbl">Phone</div><a class="val" href="tel:+15551234567">+1 (555) 123-4567</a></div>
+          </li>
+          <li>
+            <div class="ico" aria-hidden="true">⌖</div>
+            <div><div class="lbl">Location</div><span class="val">Lisbon · Remote worldwide</span></div>
+          </li>
+          <li>
+            <div class="ico" aria-hidden="true">⏱</div>
+            <div><div class="lbl">Response time</div><span class="val">Within 24 hours</span></div>
+          </li>
+        </ul>
+      </aside>
+
+      <form id="contact-form" class="contact-form reveal" novalidate>
+        <div class="field">
+          <label for="cf-name">Name <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100" />
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="255" />
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="cf-subject">Subject <span class="req" aria-hidden="true">*</span></label>
+          <input id="cf-subject" name="subject" type="text" required maxlength="150" />
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <div class="field">
+          <label for="cf-budget">Project budget</label>
+          <select id="cf-budget" name="budget">
+            <option value="">Select a range (optional)</option>
+            <option>&lt; $5k</option>
+            <option>$5k – $15k</option>
+            <option>$15k – $40k</option>
+            <option>$40k – $100k</option>
+            <option>$100k+</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="cf-message" name="message" required maxlength="2000" placeholder="What are you building? Any timelines, links, or context that would help."></textarea>
+          <span class="err" aria-live="polite"></span>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Send message</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <span class="logo-mark">A</span>
+          <span>alex<span style="color:var(--primary)">.</span>dev</span>
+        </a>
+        <p>Senior web developer crafting fast, accessible, and beautifully engineered digital products for ambitious teams.</p>
+        <div class="socials" aria-label="Social links">
+          <a href="#" aria-label="GitHub" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2 1-.3 2-.4 3-.4s2 .1 3 .4c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.3.8 1 .8 2.1v3.1c0 .3.2.7.8.6 4.5-1.5 7.8-5.8 7.8-10.9C23.5 5.6 18.4.5 12 .5z"/></svg></a>
+          <a href="#" aria-label="LinkedIn" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.9-3-1.9 0-2.1 1.5-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.7-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4c-1.2 0-2.1-1-2.1-2.1 0-1.2 1-2.1 2.1-2.1 1.2 0 2.1 1 2.1 2.1 0 1.2-1 2.1-2.1 2.1zM7.1 20.4H3.5V9h3.6v11.4zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.5C0 23.2.8 24 1.8 24h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
+          <a href="#" aria-label="Twitter / X" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.2h3.6l-7.9 9 9.3 12.3h-7.3l-5.7-7.5-6.6 7.5H.7l8.5-9.7L0 1.2h7.5l5.2 6.9 6.2-6.9zm-1.3 19.1h2L6.5 3.2h-2.1l13.2 17.1z"/></svg></a>
+          <a href="#" aria-label="Dribbble" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm7.9 5.5c1.4 1.7 2.3 3.9 2.3 6.3-.3-.1-3.4-.7-6.5-.3-.1-.2-.1-.3-.2-.5-.2-.5-.4-.9-.6-1.4 3.4-1.4 5-3.4 5-4.1zM12 1.8c2.6 0 4.9.9 6.7 2.5-.1.2-1.6 2.1-4.9 3.3C12.3 4.8 10.7 2.6 10.4 2.2c.5-.1 1-.2 1.6-.2zm-3.6.9c.3.4 1.9 2.6 3.4 5.4C7.6 9.2 3.7 9.1 3.4 9.1c.6-3 2.5-5.4 5-6.4zM2 12c0-.1 0-.2 0-.3.4 0 4.9.1 9.4-1.3.3.5.5 1 .7 1.5l-.4.1c-4.6 1.5-7 5.5-7.2 5.9C3.1 16.2 2 14.2 2 12zm10 10c-2.2 0-4.3-.8-5.9-2.1.2-.4 2-3.9 7-5.7 0 0 .1 0 .1 0 1.3 3.3 1.8 6.1 2 7-1 .5-2.1.8-3.2.8zm5.1-1.7c-.1-.7-.6-3.3-1.8-6.6 2.9-.5 5.5.3 5.8.4-.4 2.5-1.8 4.7-4 6.2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:hello@alex.dev">hello@alex.dev</a></li>
+          <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          <li>Lisbon · Remote</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> Alex Mercer. Crafted with care &amp; vanilla JS.</span>
+      <span><a href="legal.html">Privacy</a> · <a href="legal.html#terms">Terms</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" aria-label="Back to top">↑</button>
+<div id="loader" aria-hidden="true"><div class="loader-ring" role="status" aria-label="Loading"></div></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
